@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Jess 💗</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: radial-gradient(circle at top, #ffd6f5 0%, #ffb3e6 30%, #ff8fd6 60%, #ff6fc7 100%);
+      color: #3b0030;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* 🌪️ APOCALYPSE SPARKLE LAYERS 🌪️ */
+    .sparkles, .sparkles2, .sparkles3, .sparkles4, .sparkles5 {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .sparkles {
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,0.9) 0, rgba(255,255,255,0) 55%),
+        radial-gradient(circle, rgba(255,255,255,0.7) 0, rgba(255,255,255,0) 55%);
+      background-size: 4px 4px, 3px 3px;
+      animation: tw1 6s linear infinite;
+      opacity: 0.9;
+    }
+
+    .sparkles2 {
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,0.8) 0, rgba(255,255,255,0) 60%);
+      background-size: 6px 6px;
+      animation: tw2 9s linear infinite;
+      opacity: 0.7;
+    }
+
+    .sparkles3 {
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,1) 0, rgba(255,255,255,0) 70%);
+      background-size: 2px 2px;
+      animation: tw3 4s linear infinite;
+      opacity: 1;
+    }
+
+    .sparkles4 {
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,0.6) 0, rgba(255,255,255,0) 70%);
+      background-size: 8px 8px;
+      animation: tw4 12s linear infinite;
+      opacity: 0.5;
+    }
+
+    .sparkles5 {
+      background-image:
+        radial-gradient(circle, rgba(255,255,255,0.4) 0, rgba(255,255,255,0) 80%);
+      background-size: 10px 10px;
+      animation: tw5 15s linear infinite;
+      opacity: 0.4;
+    }
+
+    @keyframes tw1 { 0%{background-position:0 0;} 50%{background-position:40px 60px;} 100%{background-position:0 0;} }
+    @keyframes tw2 { 0%{background-position:10px 30px;} 50%{background-position:60px 10px;} 100%{background-position:10px 30px;} }
+    @keyframes tw3 { 0%{background-position:0 0;} 50%{background-position:30px 70px;} 100%{background-position:0 0;} }
+    @keyframes tw4 { 0%{background-position:50px 0;} 50%{background-position:0 50px;} 100%{background-position:50px 0;} }
+    @keyframes tw5 { 0%{background-position:0 50px;} 50%{background-position:50px 0;} 100%{background-position:0 50px;} }
+
+    /* 🌫️ SHIMMER FOG */
+    .fog {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle, rgba(255,200,240,0.25), rgba(255,150,220,0.15), rgba(255,120,200,0.1));
+      animation: fogMove 20s ease-in-out infinite alternate;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @keyframes fogMove {
+      0% { transform: translate(-10%, -10%); }
+      100% { transform: translate(10%, 10%); }
+    }
+
+    /* 🌟 PINK AURA GLOW */
+    .aura {
+      position: fixed;
+      inset: 0;
+      box-shadow: 0 0 200px 80px rgba(255, 100, 200, 0.4) inset;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* 🐱 FLOATING CATS */
+    .cat {
+      position: fixed;
+      width: 90px;
+      pointer-events: none;
+      z-index: 3;
+      animation: floatUp 18s linear infinite;
+      filter: drop-shadow(0 8px 12px rgba(0,0,0,0.25));
+    }
+
+    .cat img { width: 100%; }
+
+    .cat.cat1 { left: 5%; animation-delay: 0s; }
+    .cat.cat2 { left: 25%; animation-delay: 4s; }
+    .cat.cat3 { left: 55%; animation-delay: 8s; }
+    .cat.cat4 { left: 80%; animation-delay: 12s; }
+
+    @keyframes floatUp {
+      0% { transform: translateY(110vh) rotate(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      50% { transform: translateY(40vh) rotate(6deg); }
+      90% { opacity: 1; }
+      100% { transform: translateY(-20vh) rotate(-6deg); opacity: 0; }
+    }
+
+    /* ✨ CARD (READABLE MODE) */
+    .container { position: relative; z-index: 10; max-width: 900px; margin: 40px auto; padding: 24px; }
+    .card {
+      background: rgba(255,255,255,0.92);
+      border-radius: 24px;
+      padding: 32px;
+      border: 2px solid rgba(255,140,210,0.9);
+      box-shadow: 0 18px 40px rgba(255,0,140,0.35);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: conic-gradient(from 180deg, rgba(255,255,255,0), rgba(255,255,255,0.7), rgba(255,255,255,0));
+      animation: glow 8s linear infinite;
+      opacity: 0.4;
+    }
+
+    @keyframes glow { 0%{transform:rotate(0);} 100%{transform:rotate(360deg);} }
+
+    h1 { text-align:center; font-size:2.6rem; color:#ff1493; margin-bottom:10px; }
+    h2 { text-align:center; font-size:1.4rem; color:#c0006b; margin-bottom:24px; }
+    .tagline { text-align:center; font-style:italic; margin-bottom:28px; color:#7a0044; }
+
+    .section {
+      background: rgba(255,240,250,0.9);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 24px;
+      border: 1px solid rgba(255,170,220,0.9);
+    }
+
+    .section-title { font-weight:700; color:#d1007f; margin-bottom:8px; }
+    p { line-height:1.6; }
+    .highlight { color:#ff1493; font-weight:700; }
+
+    .footer-note { text-align:center; margin-top:24px; }
+    .tiny-note { text-align:center; margin-top:8px; font-size:0.8rem; color:#a00060; }
+  </style>
+</head>
+
+<body>
+
+  <!-- 🌪️ APOCALYPSE SPARKLE LAYERS -->
+  <div class="sparkles"></div>
+  <div class="sparkles2"></div>
+  <div class="sparkles3"></div>
+  <div class="sparkles4"></div>
+  <div class="sparkles5"></div>
+
+  <!-- 🌫️ FOG + AURA -->
+  <div class="fog"></div>
+  <div class="aura"></div>
+
+  <!-- 🐱 FLOATING CATS -->
+  <div class="cat cat1"><img src="cat1.png"></div>
+  <div class="cat cat2"><img src="cat2.png"></div>
+  <div class="cat cat3"><img src="cat3.png"></div>
+  <div class="cat cat4"><img src="cat4.png"></div>
+
+  <!-- ✨ RANDOM SPARKLE PARTICLES (JS ENGINE) -->
+  <script>
+    const makeSparkle = () => {
+      const s = document.createElement("div");
+      s.style.position = "fixed";
+      s.style.width = s.style.height = Math.random() * 6 + 3 + "px";
+      s.style.background = "white";
+      s.style.borderRadius = "50%";
+      s.style.left = Math.random() * window.innerWidth + "px";
+      s.style.top = Math.random() * window.innerHeight + "px";
+      s.style.opacity = Math.random();
+      s.style.zIndex = 2;
+      s.style.filter = "drop-shadow(0 0 6px white)";
+      s.style.animation = `fade ${Math.random()*3+2}s linear`;
+      document.body.appendChild(s);
+      setTimeout(() => s.remove(), 4000);
+    };
+
+    setInterval(makeSparkle, 40);
+
+    document.addEventListener("mousemove", e => {
+      for (let i = 0; i < 4; i++) {
+        const t = document.createElement("div");
+        t.style.position = "fixed";
+        t.style.width = t.style.height = "4px";
+        t.style.background = "white";
+        t.style.borderRadius = "50%";
+        t.style.left = e.clientX + (Math.random()*20-10) + "px";
+        t.style.top = e.clientY + (Math.random()*20-10) + "px";
+        t.style.opacity = 1;
+        t.style.zIndex = 5;
+        t.style.filter = "drop-shadow(0 0 6px white)";
+        t.style.animation = "fade 1s linear";
+        document.body.appendChild(t);
+        setTimeout(() => t.remove(), 1000);
+      }
+    });
+  </script>
+
+  <style>
+    @keyframes fade {
+      0% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(0.2); }
+    }
+  </style>
+
+  <!-- 💗 YOUR ORIGINAL CONTENT (UNTOUCHED) -->
+  <div class="container">
+    <div class="card">
+
+      <h1>Hi Jess 💗</h1>
+      <h2>Official “Please Don’t Hate Me for Temu” Page</h2>
+      <p class="tagline">Hand‑coded with way more effort than any pair of pants is worth.</p>
+
+      <div class="section">
+        <div class="section-title">1. The Apology</div>
+        <p>I know now that <span class="highlight">Temu = bad vibes</span> in your world, and I’m genuinely sorry
+          for brushing that off. I didn’t mean to ignore your values
+          or make you feel upset about it. You matter more to me than any “5 pants for $65” deal
+          ever could.</p>
+      </div>
+
+      <div class="section">
+        <div class="section-title">2. The Compliments (100% True)</div>
+        You are <span class="highlight">really, really cool</span>, ridiculously beautiful, and honestly one of the
+          most interesting people I’ve met. The way you can look at a random light and go,
+          “That’s from Lighting Direct” or "That is not a Lighting Direct light" blows my mind every time. I’ve never been so impressed
+          by someone’s super‑specific talent and I absolutely admire that about you.
+      </div>
+
+      <div class="section">
+        <div class="section-title">3. This whole page is pink on purpose—because it’s your favourite colour and I wanted this
+          to feel like your space. If I could, I’d make the whole internet pink for you
+          (but for now, you get this little corner of it).</p>
+      </div>
+
+      <div class="section">
+        <div class="section-title">4. The Cats & Sparkles</div>
+          Floating cats? Sparkles? Slightly chaotic energy? That’s my way of saying:
+          I know this is a bit over the top, but so is how much I want to be back in your
+          good graces. Every little cat drifting across this page is basically me going,
+          “I’m sorry, please don’t put me on strike 2.” 🐱✨ </div>
+
+      <div class="section">
+        <div class="section-title">5. The Important Part</div>
+          I really like spending time with you, and I would love the chance to go with you on
+          that <span class="highlight">third date</span>properly, Temu‑free, and fully aligned with your standards.
+          If you’re willing, I’d love to prove that I can listen, learn, and do better.</div>
+
+      <div class="footer-note">
+        If this page made you smile even a tiny bit,<br>
+        maybe that’s my first step out of strike 1? ♥
+      </div>
+
+      <div class="tiny-note">P.S. I solemnly swear on my “no more Temu” era.</div>
+
+    </div>
+  </div>
+
+</body>
+</html>
